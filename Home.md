@@ -1,4 +1,4 @@
-# A PHP Library for Domus ERP API
+# Domus ERP for PHP
 
 ## Important
 All the code examples described here work from the \DomusErp\Sdk\DomusClient object, created as follows:
