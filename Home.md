@@ -8,3 +8,5 @@ $domusClient = new \DomusErp\Sdk\DomusClient('host', 'port', 'user', 'password')
 
 ### Índice
 * [Important](#Important)
+* Resources
+    * [[Products]]
